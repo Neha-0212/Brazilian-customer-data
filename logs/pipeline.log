@@ -1,0 +1,257 @@
+2026-05-12 00:09:05.684 | INFO     | scripts.utils:wrapper:17 - START: run_ingestion
+2026-05-12 00:09:05.751 | INFO     | scripts.utils:wrapper:17 - START: load_raw_csv
+2026-05-12 00:09:06.941 | INFO     | scripts.utils:log_row_counts:26 - [orders] rows=99,441 | cols=8
+2026-05-12 00:09:06.944 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  load_raw_csv — 1.19s
+2026-05-12 00:09:06.945 | INFO     | scripts.utils:wrapper:17 - START: write_to_db
+2026-05-12 00:09:10.849 | INFO     | __main__:write_to_db:25 - Written: raw_orders (99,441 rows)
+2026-05-12 00:09:10.851 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  write_to_db — 3.91s
+2026-05-12 00:09:10.852 | INFO     | scripts.utils:wrapper:17 - START: load_raw_csv
+2026-05-12 00:09:11.374 | INFO     | scripts.utils:log_row_counts:26 - [order_items] rows=112,650 | cols=7
+2026-05-12 00:09:11.380 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  load_raw_csv — 0.53s
+2026-05-12 00:09:11.390 | INFO     | scripts.utils:wrapper:17 - START: write_to_db
+2026-05-12 00:09:12.993 | INFO     | __main__:write_to_db:25 - Written: raw_order_items (112,650 rows)
+2026-05-12 00:09:12.993 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  write_to_db — 1.6s
+2026-05-12 00:09:12.993 | INFO     | scripts.utils:wrapper:17 - START: load_raw_csv
+2026-05-12 00:09:13.231 | INFO     | scripts.utils:log_row_counts:26 - [order_payments] rows=103,886 | cols=5
+2026-05-12 00:09:13.231 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  load_raw_csv — 0.24s
+2026-05-12 00:09:13.231 | INFO     | scripts.utils:wrapper:17 - START: write_to_db
+2026-05-12 00:09:14.322 | INFO     | __main__:write_to_db:25 - Written: raw_order_payments (103,886 rows)
+2026-05-12 00:09:14.322 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  write_to_db — 1.09s
+2026-05-12 00:09:14.322 | INFO     | scripts.utils:wrapper:17 - START: load_raw_csv
+2026-05-12 00:09:15.085 | INFO     | scripts.utils:log_row_counts:26 - [order_reviews] rows=99,224 | cols=7
+2026-05-12 00:09:15.086 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  load_raw_csv — 0.76s
+2026-05-12 00:09:15.086 | INFO     | scripts.utils:wrapper:17 - START: write_to_db
+2026-05-12 00:09:16.773 | INFO     | __main__:write_to_db:25 - Written: raw_order_reviews (99,224 rows)
+2026-05-12 00:09:16.773 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  write_to_db — 1.69s
+2026-05-12 00:09:16.775 | INFO     | scripts.utils:wrapper:17 - START: load_raw_csv
+2026-05-12 00:09:17.105 | INFO     | scripts.utils:log_row_counts:26 - [customers] rows=99,441 | cols=5
+2026-05-12 00:09:17.105 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  load_raw_csv — 0.33s
+2026-05-12 00:09:17.105 | INFO     | scripts.utils:wrapper:17 - START: write_to_db
+2026-05-12 00:09:18.221 | INFO     | __main__:write_to_db:25 - Written: raw_customers (99,441 rows)
+2026-05-12 00:09:18.221 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  write_to_db — 1.12s
+2026-05-12 00:09:18.225 | INFO     | scripts.utils:wrapper:17 - START: load_raw_csv
+2026-05-12 00:09:18.371 | INFO     | scripts.utils:log_row_counts:26 - [products] rows=32,951 | cols=9
+2026-05-12 00:09:18.371 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  load_raw_csv — 0.15s
+2026-05-12 00:09:18.371 | INFO     | scripts.utils:wrapper:17 - START: write_to_db
+2026-05-12 00:09:19.122 | INFO     | __main__:write_to_db:25 - Written: raw_products (32,951 rows)
+2026-05-12 00:09:19.122 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  write_to_db — 0.75s
+2026-05-12 00:09:19.123 | INFO     | scripts.utils:wrapper:17 - START: load_raw_csv
+2026-05-12 00:09:19.166 | INFO     | scripts.utils:log_row_counts:26 - [sellers] rows=3,095 | cols=4
+2026-05-12 00:09:19.169 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  load_raw_csv — 0.05s
+2026-05-12 00:09:19.169 | INFO     | scripts.utils:wrapper:17 - START: write_to_db
+2026-05-12 00:09:19.246 | INFO     | __main__:write_to_db:25 - Written: raw_sellers (3,095 rows)
+2026-05-12 00:09:19.248 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  write_to_db — 0.08s
+2026-05-12 00:09:19.248 | INFO     | scripts.utils:wrapper:17 - START: load_raw_csv
+2026-05-12 00:09:21.939 | INFO     | scripts.utils:log_row_counts:26 - [geolocation] rows=1,000,163 | cols=5
+2026-05-12 00:09:21.939 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  load_raw_csv — 2.69s
+2026-05-12 00:09:21.999 | INFO     | scripts.utils:log_row_counts:26 - [geolocation_deduped] rows=19,015 | cols=5
+2026-05-12 00:09:21.999 | INFO     | scripts.utils:wrapper:17 - START: write_to_db
+2026-05-12 00:09:22.363 | INFO     | __main__:write_to_db:25 - Written: raw_geolocation (19,015 rows)
+2026-05-12 00:09:22.363 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  write_to_db — 0.36s
+2026-05-12 00:09:22.363 | INFO     | scripts.utils:wrapper:17 - START: load_raw_csv
+2026-05-12 00:09:22.425 | INFO     | scripts.utils:log_row_counts:26 - [category_translation] rows=71 | cols=2
+2026-05-12 00:09:22.426 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  load_raw_csv — 0.06s
+2026-05-12 00:09:22.426 | INFO     | scripts.utils:wrapper:17 - START: write_to_db
+2026-05-12 00:09:22.448 | INFO     | __main__:write_to_db:25 - Written: raw_category_translation (71 rows)
+2026-05-12 00:09:22.448 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  write_to_db — 0.02s
+2026-05-12 00:09:22.448 | SUCCESS  | __main__:run_ingestion:42 - All raw tables loaded into database.
+2026-05-12 00:09:22.448 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  run_ingestion — 16.76s
+2026-05-12 00:09:57.634 | INFO     | scripts.utils:wrapper:17 - START: run_transform
+2026-05-12 00:09:57.677 | INFO     | scripts.utils:wrapper:17 - START: build_staging_orders
+2026-05-12 00:09:58.450 | INFO     | scripts.utils:validate_columns:33 - [orders] Schema OK — all required columns present
+2026-05-12 00:10:06.336 | INFO     | __main__:build_staging_orders:55 - stg_orders: 99,441 rows
+2026-05-12 00:10:06.339 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  build_staging_orders — 8.66s
+2026-05-12 00:10:06.341 | INFO     | scripts.utils:wrapper:17 - START: build_staging_order_items
+2026-05-12 00:10:07.334 | INFO     | scripts.utils:validate_columns:33 - [order_items] Schema OK — all required columns present
+2026-05-12 00:10:10.077 | INFO     | __main__:build_staging_order_items:73 - stg_order_items: 112,650 rows
+2026-05-12 00:10:10.077 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  build_staging_order_items — 3.74s
+2026-05-12 00:10:10.077 | INFO     | scripts.utils:wrapper:17 - START: build_staging_payments
+2026-05-12 00:10:30.039 | INFO     | __main__:build_staging_payments:93 - stg_payments: 99,440 rows
+2026-05-12 00:10:30.040 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  build_staging_payments — 19.96s
+2026-05-12 00:10:30.040 | INFO     | scripts.utils:wrapper:17 - START: build_staging_reviews
+2026-05-12 00:10:34.396 | INFO     | __main__:build_staging_reviews:111 - stg_reviews: 98,673 rows
+2026-05-12 00:10:34.396 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  build_staging_reviews — 4.36s
+2026-05-12 00:10:34.396 | INFO     | scripts.utils:wrapper:17 - START: build_staging_products
+2026-05-12 00:10:35.539 | INFO     | __main__:build_staging_products:127 - stg_products: 32,951 rows
+2026-05-12 00:10:35.539 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  build_staging_products — 1.14s
+2026-05-12 00:10:35.539 | INFO     | scripts.utils:wrapper:17 - START: build_final_analytics_table
+2026-05-12 00:10:45.922 | SUCCESS  | __main__:build_final_analytics_table:195 - fct_order_items built: 112,650 rows
+2026-05-12 00:10:45.922 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  build_final_analytics_table — 10.38s
+2026-05-12 00:10:45.922 | SUCCESS  | __main__:run_transform:207 - All staging + fact tables ready.
+2026-05-12 00:10:45.924 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  run_transform — 48.29s
+2026-05-12 00:11:10.452 | INFO     | scripts.utils:wrapper:17 - START: run_kpi_engine
+2026-05-12 00:11:13.935 | INFO     | __main__:run_kpi_engine:148 - KPI Engine loaded 110,197 delivered order-item rows
+2026-05-12 00:13:40.036 | INFO     | scripts.utils:wrapper:17 - START: run_kpi_engine
+2026-05-12 00:13:42.697 | INFO     | __main__:run_kpi_engine:156 - KPI Engine loaded 110,197 delivered order-item rows
+2026-05-12 00:14:06.798 | SUCCESS  | __main__:run_kpi_engine:181 - All KPIs written to database.
+2026-05-12 00:14:06.799 | INFO     | __main__:run_kpi_engine:183 -   total_revenue_brl: 13221498.11
+2026-05-12 00:14:06.799 | INFO     | __main__:run_kpi_engine:183 -   total_delivered_orders: 96478
+2026-05-12 00:14:06.799 | INFO     | __main__:run_kpi_engine:183 -   average_order_value: 137.04
+2026-05-12 00:14:06.799 | INFO     | __main__:run_kpi_engine:183 -   avg_review_score: 4.082
+2026-05-12 00:14:06.799 | INFO     | __main__:run_kpi_engine:183 -   late_delivery_rate_pct: 7.57
+2026-05-12 00:14:06.799 | INFO     | __main__:run_kpi_engine:183 -   avg_delivery_days: 12.1
+2026-05-12 00:14:06.799 | INFO     | __main__:run_kpi_engine:183 -   repeat_customer_rate: 0.0
+2026-05-12 00:14:06.799 | INFO     | __main__:run_kpi_engine:183 -   credit_card_pct: 77.02
+2026-05-12 00:14:06.799 | INFO     | __main__:run_kpi_engine:183 -   avg_freight_pct: 21.35
+2026-05-12 00:14:06.807 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  run_kpi_engine — 26.77s
+2026-05-12 00:14:45.420 | INFO     | scripts.utils:wrapper:17 - START: run_sql_analytics
+2026-05-12 00:14:45.423 | INFO     | scripts.utils:wrapper:17 - START: cohort_analysis
+2026-05-12 23:44:56.867 | INFO     | scripts.utils:wrapper:17 - START: run_kpi_engine
+2026-05-12 23:44:59.046 | INFO     | __main__:run_kpi_engine:156 - KPI Engine loaded 110,197 delivered order-item rows
+2026-05-12 23:45:22.095 | SUCCESS  | __main__:run_kpi_engine:181 - All KPIs written to database.
+2026-05-12 23:45:22.098 | INFO     | __main__:run_kpi_engine:183 -   total_revenue_brl: 13221498.11
+2026-05-12 23:45:22.100 | INFO     | __main__:run_kpi_engine:183 -   total_delivered_orders: 96478
+2026-05-12 23:45:22.102 | INFO     | __main__:run_kpi_engine:183 -   average_order_value: 137.04
+2026-05-12 23:45:22.102 | INFO     | __main__:run_kpi_engine:183 -   avg_review_score: 4.082
+2026-05-12 23:45:22.107 | INFO     | __main__:run_kpi_engine:183 -   late_delivery_rate_pct: 7.57
+2026-05-12 23:45:22.114 | INFO     | __main__:run_kpi_engine:183 -   avg_delivery_days: 12.1
+2026-05-12 23:45:22.114 | INFO     | __main__:run_kpi_engine:183 -   repeat_customer_rate: 0.0
+2026-05-12 23:45:22.114 | INFO     | __main__:run_kpi_engine:183 -   credit_card_pct: 77.02
+2026-05-12 23:45:22.116 | INFO     | __main__:run_kpi_engine:183 -   avg_freight_pct: 21.35
+2026-05-12 23:45:22.118 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  run_kpi_engine — 25.25s
+2026-05-12 23:45:40.126 | INFO     | scripts.utils:wrapper:17 - START: run_sql_analytics
+2026-05-12 23:45:40.127 | INFO     | scripts.utils:wrapper:17 - START: cohort_analysis
+2026-05-12 23:49:57.999 | INFO     | scripts.utils:wrapper:17 - START: run_sql_analytics
+2026-05-12 23:49:58.000 | INFO     | __main__:run_sql_analytics:408 - ============================================================
+2026-05-12 23:49:58.000 | INFO     | __main__:run_sql_analytics:409 - STARTING ADVANCED SQL ANALYTICS PIPELINE
+2026-05-12 23:49:58.000 | INFO     | __main__:run_sql_analytics:410 - ============================================================
+2026-05-12 23:49:58.001 | INFO     | scripts.utils:wrapper:17 - START: optimize_sqlite
+2026-05-12 23:49:58.001 | INFO     | __main__:optimize_sqlite:44 - Applying SQLite optimizations...
+2026-05-13 00:32:36.308 | INFO     | scripts.utils:wrapper:17 - START: run_ingestion
+2026-05-13 00:32:36.349 | INFO     | scripts.utils:wrapper:17 - START: load_raw_csv
+2026-05-13 00:32:37.284 | INFO     | scripts.utils:log_row_counts:26 - [orders] rows=99,441 | cols=8
+2026-05-13 00:32:37.285 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  load_raw_csv — 0.94s
+2026-05-13 00:32:37.286 | INFO     | scripts.utils:wrapper:17 - START: write_to_db
+2026-05-13 00:32:40.988 | INFO     | __main__:write_to_db:25 - Written: raw_orders (99,441 rows)
+2026-05-13 00:32:40.989 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  write_to_db — 3.7s
+2026-05-13 00:32:40.989 | INFO     | scripts.utils:wrapper:17 - START: load_raw_csv
+2026-05-13 00:32:41.531 | INFO     | scripts.utils:log_row_counts:26 - [order_items] rows=112,650 | cols=7
+2026-05-13 00:32:41.531 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  load_raw_csv — 0.54s
+2026-05-13 00:32:41.533 | INFO     | scripts.utils:wrapper:17 - START: write_to_db
+2026-05-13 00:32:43.189 | INFO     | __main__:write_to_db:25 - Written: raw_order_items (112,650 rows)
+2026-05-13 00:32:43.189 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  write_to_db — 1.66s
+2026-05-13 00:32:43.190 | INFO     | scripts.utils:wrapper:17 - START: load_raw_csv
+2026-05-13 00:32:43.414 | INFO     | scripts.utils:log_row_counts:26 - [order_payments] rows=103,886 | cols=5
+2026-05-13 00:32:43.414 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  load_raw_csv — 0.22s
+2026-05-13 00:32:43.415 | INFO     | scripts.utils:wrapper:17 - START: write_to_db
+2026-05-13 00:32:44.591 | INFO     | __main__:write_to_db:25 - Written: raw_order_payments (103,886 rows)
+2026-05-13 00:32:44.592 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  write_to_db — 1.18s
+2026-05-13 00:32:44.592 | INFO     | scripts.utils:wrapper:17 - START: load_raw_csv
+2026-05-13 00:32:45.290 | INFO     | scripts.utils:log_row_counts:26 - [order_reviews] rows=99,224 | cols=7
+2026-05-13 00:32:45.291 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  load_raw_csv — 0.7s
+2026-05-13 00:32:45.292 | INFO     | scripts.utils:wrapper:17 - START: write_to_db
+2026-05-13 00:32:47.014 | INFO     | __main__:write_to_db:25 - Written: raw_order_reviews (99,224 rows)
+2026-05-13 00:32:47.014 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  write_to_db — 1.72s
+2026-05-13 00:32:47.015 | INFO     | scripts.utils:wrapper:17 - START: load_raw_csv
+2026-05-13 00:32:47.336 | INFO     | scripts.utils:log_row_counts:26 - [customers] rows=99,441 | cols=5
+2026-05-13 00:32:47.336 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  load_raw_csv — 0.32s
+2026-05-13 00:32:47.337 | INFO     | scripts.utils:wrapper:17 - START: write_to_db
+2026-05-13 00:32:48.589 | INFO     | __main__:write_to_db:25 - Written: raw_customers (99,441 rows)
+2026-05-13 00:32:48.589 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  write_to_db — 1.25s
+2026-05-13 00:32:48.589 | INFO     | scripts.utils:wrapper:17 - START: load_raw_csv
+2026-05-13 00:32:48.695 | INFO     | scripts.utils:log_row_counts:26 - [products] rows=32,951 | cols=9
+2026-05-13 00:32:48.695 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  load_raw_csv — 0.11s
+2026-05-13 00:32:48.696 | INFO     | scripts.utils:wrapper:17 - START: write_to_db
+2026-05-13 00:32:49.215 | INFO     | __main__:write_to_db:25 - Written: raw_products (32,951 rows)
+2026-05-13 00:32:49.215 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  write_to_db — 0.52s
+2026-05-13 00:32:49.216 | INFO     | scripts.utils:wrapper:17 - START: load_raw_csv
+2026-05-13 00:32:49.227 | INFO     | scripts.utils:log_row_counts:26 - [sellers] rows=3,095 | cols=4
+2026-05-13 00:32:49.227 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  load_raw_csv — 0.01s
+2026-05-13 00:32:49.228 | INFO     | scripts.utils:wrapper:17 - START: write_to_db
+2026-05-13 00:32:49.271 | INFO     | __main__:write_to_db:25 - Written: raw_sellers (3,095 rows)
+2026-05-13 00:32:49.271 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  write_to_db — 0.04s
+2026-05-13 00:32:49.271 | INFO     | scripts.utils:wrapper:17 - START: load_raw_csv
+2026-05-13 00:32:51.085 | INFO     | scripts.utils:log_row_counts:26 - [geolocation] rows=1,000,163 | cols=5
+2026-05-13 00:32:51.086 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  load_raw_csv — 1.82s
+2026-05-13 00:32:51.131 | INFO     | scripts.utils:log_row_counts:26 - [geolocation_deduped] rows=19,015 | cols=5
+2026-05-13 00:32:51.132 | INFO     | scripts.utils:wrapper:17 - START: write_to_db
+2026-05-13 00:32:51.403 | INFO     | __main__:write_to_db:25 - Written: raw_geolocation (19,015 rows)
+2026-05-13 00:32:51.404 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  write_to_db — 0.27s
+2026-05-13 00:32:51.404 | INFO     | scripts.utils:wrapper:17 - START: load_raw_csv
+2026-05-13 00:32:51.407 | INFO     | scripts.utils:log_row_counts:26 - [category_translation] rows=71 | cols=2
+2026-05-13 00:32:51.408 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  load_raw_csv — 0.0s
+2026-05-13 00:32:51.408 | INFO     | scripts.utils:wrapper:17 - START: write_to_db
+2026-05-13 00:32:51.426 | INFO     | __main__:write_to_db:25 - Written: raw_category_translation (71 rows)
+2026-05-13 00:32:51.426 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  write_to_db — 0.02s
+2026-05-13 00:32:51.428 | SUCCESS  | __main__:run_ingestion:42 - All raw tables loaded into database.
+2026-05-13 00:32:51.428 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  run_ingestion — 15.12s
+2026-05-13 00:32:59.992 | INFO     | scripts.utils:wrapper:17 - START: run_transform
+2026-05-13 00:33:00.023 | INFO     | scripts.utils:wrapper:17 - START: build_staging_orders
+2026-05-13 00:33:00.749 | INFO     | scripts.utils:validate_columns:33 - [orders] Schema OK — all required columns present
+2026-05-13 00:33:06.476 | INFO     | __main__:build_staging_orders:55 - stg_orders: 99,441 rows
+2026-05-13 00:33:06.476 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  build_staging_orders — 6.45s
+2026-05-13 00:33:06.477 | INFO     | scripts.utils:wrapper:17 - START: build_staging_order_items
+2026-05-13 00:33:07.156 | INFO     | scripts.utils:validate_columns:33 - [order_items] Schema OK — all required columns present
+2026-05-13 00:33:09.225 | INFO     | __main__:build_staging_order_items:73 - stg_order_items: 112,650 rows
+2026-05-13 00:33:09.226 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  build_staging_order_items — 2.75s
+2026-05-13 00:33:09.227 | INFO     | scripts.utils:wrapper:17 - START: build_staging_payments
+2026-05-13 00:33:26.581 | INFO     | __main__:build_staging_payments:93 - stg_payments: 99,440 rows
+2026-05-13 00:33:26.581 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  build_staging_payments — 17.35s
+2026-05-13 00:33:26.582 | INFO     | scripts.utils:wrapper:17 - START: build_staging_reviews
+2026-05-13 00:33:29.278 | INFO     | __main__:build_staging_reviews:111 - stg_reviews: 98,673 rows
+2026-05-13 00:33:29.279 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  build_staging_reviews — 2.7s
+2026-05-13 00:33:29.279 | INFO     | scripts.utils:wrapper:17 - START: build_staging_products
+2026-05-13 00:33:30.005 | INFO     | __main__:build_staging_products:127 - stg_products: 32,951 rows
+2026-05-13 00:33:30.006 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  build_staging_products — 0.73s
+2026-05-13 00:33:30.006 | INFO     | scripts.utils:wrapper:17 - START: build_final_analytics_table
+2026-05-13 00:33:36.558 | SUCCESS  | __main__:build_final_analytics_table:195 - fct_order_items built: 112,650 rows
+2026-05-13 00:33:36.558 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  build_final_analytics_table — 6.55s
+2026-05-13 00:33:36.559 | SUCCESS  | __main__:run_transform:207 - All staging + fact tables ready.
+2026-05-13 00:33:36.559 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  run_transform — 36.57s
+2026-05-13 00:34:25.748 | INFO     | scripts.utils:wrapper:17 - START: run_kpi_engine
+2026-05-13 00:34:27.782 | INFO     | __main__:run_kpi_engine:173 - KPI Engine loaded 110,197 delivered order-item rows
+2026-05-13 00:34:50.760 | SUCCESS  | __main__:run_kpi_engine:200 - All KPIs written to database.
+2026-05-13 00:34:50.761 | INFO     | __main__:run_kpi_engine:202 -   total_revenue_brl: 13221498.11
+2026-05-13 00:34:50.761 | INFO     | __main__:run_kpi_engine:202 -   total_delivered_orders: 96478
+2026-05-13 00:34:50.762 | INFO     | __main__:run_kpi_engine:202 -   average_order_value: 137.04
+2026-05-13 00:34:50.762 | INFO     | __main__:run_kpi_engine:202 -   avg_review_score: 4.082
+2026-05-13 00:34:50.763 | INFO     | __main__:run_kpi_engine:202 -   late_delivery_rate_pct: 7.57
+2026-05-13 00:34:50.763 | INFO     | __main__:run_kpi_engine:202 -   avg_delivery_days: 12.1
+2026-05-13 00:34:50.763 | INFO     | __main__:run_kpi_engine:202 -   repeat_customer_rate: 0.0
+2026-05-13 00:34:50.764 | INFO     | __main__:run_kpi_engine:202 -   credit_card_pct: 77.02
+2026-05-13 00:34:50.764 | INFO     | __main__:run_kpi_engine:202 -   avg_freight_pct: 21.35
+2026-05-13 00:34:50.766 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  run_kpi_engine — 25.02s
+2026-05-13 00:35:04.726 | INFO     | scripts.utils:wrapper:17 - START: run_sql_analytics
+2026-05-13 00:35:04.727 | INFO     | __main__:run_sql_analytics:259 - Starting SQL analytics pipeline...
+2026-05-13 00:35:04.727 | INFO     | scripts.utils:wrapper:17 - START: cohort_analysis
+2026-05-13 00:35:20.960 | SUCCESS  | __main__:cohort_analysis:57 - analytics_cohort: 23 rows
+2026-05-13 00:35:20.960 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  cohort_analysis — 16.23s
+2026-05-13 00:35:20.961 | INFO     | scripts.utils:wrapper:17 - START: seller_ranking
+2026-05-13 00:35:21.627 | ERROR    | __main__:seller_ranking:102 - seller_ranking failed: Cannot convert non-finite values (NA or inf) to integer.Replace or remove non-finite values or cast to an integer typethat supports these values (e.g. 'Int64')
+2026-05-13 00:35:21.629 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  seller_ranking — 0.67s
+2026-05-13 00:35:21.630 | INFO     | scripts.utils:wrapper:17 - START: product_category_trends
+2026-05-13 00:35:22.252 | SUCCESS  | __main__:product_category_trends:138 - analytics_category_trends: 1243 rows
+2026-05-13 00:35:22.253 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  product_category_trends — 0.62s
+2026-05-13 00:35:22.254 | INFO     | scripts.utils:wrapper:17 - START: delivery_performance_by_route
+2026-05-13 00:35:22.895 | SUCCESS  | __main__:delivery_performance_by_route:183 - analytics_delivery_routes: 213 rows
+2026-05-13 00:35:22.896 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  delivery_performance_by_route — 0.64s
+2026-05-13 00:35:22.896 | INFO     | scripts.utils:wrapper:17 - START: payment_behavior
+2026-05-13 00:35:23.375 | SUCCESS  | __main__:payment_behavior:218 - analytics_payment_summary: 5 metrics
+2026-05-13 00:35:23.376 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  payment_behavior — 0.48s
+2026-05-13 00:35:23.376 | INFO     | scripts.utils:wrapper:17 - START: hourly_order_patterns
+2026-05-13 00:35:23.798 | SUCCESS  | __main__:hourly_order_patterns:251 - analytics_hourly_orders + analytics_dow_orders created
+2026-05-13 00:35:23.798 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  hourly_order_patterns — 0.42s
+2026-05-13 00:35:23.799 | SUCCESS  | __main__:run_sql_analytics:266 - All analytics tables created successfully.
+2026-05-13 00:35:23.799 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  run_sql_analytics — 19.07s
+2026-05-13 00:38:15.215 | INFO     | scripts.utils:wrapper:17 - START: run_sql_analytics
+2026-05-13 00:38:15.215 | INFO     | __main__:run_sql_analytics:259 - Starting SQL analytics pipeline...
+2026-05-13 00:38:15.215 | INFO     | scripts.utils:wrapper:17 - START: cohort_analysis
+2026-05-13 00:38:34.850 | SUCCESS  | __main__:cohort_analysis:57 - analytics_cohort: 23 rows
+2026-05-13 00:38:34.851 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  cohort_analysis — 19.64s
+2026-05-13 00:38:34.851 | INFO     | scripts.utils:wrapper:17 - START: seller_ranking
+2026-05-13 00:38:35.700 | SUCCESS  | __main__:seller_ranking:99 - analytics_seller_ranking: 2970 rows
+2026-05-13 00:38:35.701 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  seller_ranking — 0.85s
+2026-05-13 00:38:35.702 | INFO     | scripts.utils:wrapper:17 - START: product_category_trends
+2026-05-13 00:38:36.480 | SUCCESS  | __main__:product_category_trends:138 - analytics_category_trends: 1243 rows
+2026-05-13 00:38:36.481 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  product_category_trends — 0.78s
+2026-05-13 00:38:36.482 | INFO     | scripts.utils:wrapper:17 - START: delivery_performance_by_route
+2026-05-13 00:38:37.248 | SUCCESS  | __main__:delivery_performance_by_route:183 - analytics_delivery_routes: 213 rows
+2026-05-13 00:38:37.250 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  delivery_performance_by_route — 0.77s
+2026-05-13 00:38:37.250 | INFO     | scripts.utils:wrapper:17 - START: payment_behavior
+2026-05-13 00:38:37.737 | SUCCESS  | __main__:payment_behavior:218 - analytics_payment_summary: 5 metrics
+2026-05-13 00:38:37.738 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  payment_behavior — 0.49s
+2026-05-13 00:38:37.738 | INFO     | scripts.utils:wrapper:17 - START: hourly_order_patterns
+2026-05-13 00:38:38.194 | SUCCESS  | __main__:hourly_order_patterns:251 - analytics_hourly_orders + analytics_dow_orders created
+2026-05-13 00:38:38.195 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  hourly_order_patterns — 0.46s
+2026-05-13 00:38:38.195 | SUCCESS  | __main__:run_sql_analytics:266 - All analytics tables created successfully.
+2026-05-13 00:38:38.195 | SUCCESS  | scripts.utils:wrapper:20 - DONE:  run_sql_analytics — 22.98s

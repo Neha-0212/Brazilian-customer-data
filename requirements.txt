@@ -1,0 +1,14 @@
+pandas
+numpy
+sqlalchemy
+matplotlib
+seaborn
+plotly
+scipy
+scikit-learn
+streamlit
+kagglehub
+python-dotenv
+openpyxl
+loguru
+tabulate
