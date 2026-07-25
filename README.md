@@ -1,3 +1,4 @@
+# Live project link - 
 # Olist Brazilian E-Commerce — Production Analytics Project
 
 > End-to-end analytics pipeline: data ingestion → ETL → KPI engine → SQL analytics → Streamlit dashboard
